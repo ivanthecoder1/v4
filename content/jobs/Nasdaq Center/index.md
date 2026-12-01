@@ -7,6 +7,6 @@ range: 'Jan 2024 - May 2024'
 url: 'https://www.studiocorsair.com/'
 ---
 
-- Delivered payroll automation features using TypeScript and Jest for an internal payment system, improving payroll efficiency by 50%.
-- Integrated TimeDoctor and Revolut APIs to automate payments based on tracked hours, ensuring accurate and timely payroll management.
-- Updated outdated software dependencies and incorporated ESLint rules into the GitHub workflow, ensuring best coding practices.
+- Built payroll automation features in TypeScript, with Jest unit tests, for an internal payment system, cutting manual payroll processing time by 50%.
+- Integrated the TimeDoctor and Revolut APIs to automatically calculate and send payments based on tracked hours.
+- Upgraded outdated dependencies and added ESLint checks to the GitHub Actions CI pipeline to enforce consistent code quality.

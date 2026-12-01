@@ -7,6 +7,6 @@ range: 'August 2022 - September 2024'
 url: 'https://lts.lehigh.edu/'
 ---
 
-- Maintained 160+ university websites by resolving front-end issues through Jira ticket requests using HTML, CSS, and JavaScript, ensuring reliable functionality and a consistent user experience.
-- Improved website accessibility by 10% across Lehigh University's web ecosystem by identifying and remediating accessibility issues with DubBot, supporting compliance with accessibility standards.
-- Migrated 300+ web pages from Drupal 7 to Drupal 9, updating themes, validating content, and ensuring a seamless transition with minimal disruption.
+- Maintained 160+ university websites, resolving front-end issues submitted through Jira using HTML, CSS, and JavaScript.
+- Improved accessibility scores by 10% across Lehigh's web ecosystem by identifying and fixing issues flagged by DubBot, supporting WCAG compliance.
+- Migrated 300+ web pages from Drupal 7 to Drupal 9, updating themes and validating content to ensure a smooth transition.

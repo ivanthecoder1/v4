@@ -7,16 +7,9 @@ range: 'July 2025 - Present'
 url: 'https://cards.barclaycardus.com/banking/about-us/'
 ---
 
-- Building a multi-agent AI platform that automates legacy API modernization by generating OpenAPI specifications
-  and service implementations, eliminating hours of manual engineering effort per API.
-- Designing and developing an LLM-driven feedback pipeline using GitLab webhooks that incorporates human
-  review to continuously improve generated OpenAPI specifications and service implementations.
-- Implementing a React and TypeScript workflow management dashboard for monitoring agent execution, visualizing
-  pipeline status, and orchestrating multi-step automation workflows.
-- Developing backend services and REST APIs for agent lifecycle management, task orchestration, execution tracking, and workflow state persistence.
-- Building a Python-based Model Context Protocol (MCP) integration for GitLab that automates branch creation,
-  commits, pull requests, and repository interactions for AI-generated code.
-- Maintaining Kubernetes (AWS EKS) deployments for multiple AI services, deploying Docker images, monitoring pod
-  health, and validating updates to agentic AI workflows and MCP tooling.
-- Integrated Qualtrics surveys across Barclays card-servicing websites by hosting the JavaScript library and
-  automating deployments via GitLab CI/CD, Jenkins, and AWS S3.
+- Building a multi-agent AI platform to automate legacy API modernization, generating OpenAPI specs and service implementations; projected to accelerate development by 30–40% and reduce migration time by 50%.
+- Designing a human-in-the-loop revision pipeline using GitLab webhooks, where closing an AI-generated merge request re-triggers the agent workflow in revision mode with the reviewer's feedback as added context.
+- Implementing a React/TypeScript dashboard and APIs backed by DynamoDB for agent lifecycle management, giving engineers visibility into execution status, failures, and workflow orchestration.
+- Building a Python MCP (Model Context Protocol) server and client for GitLab, and maintaining Kubernetes (AWS EKS) deployments to automate repository operations and validate agentic workflow updates.
+- Documented the agentic AI platform (GitLab MCP integration, APIs, system setup) and onboarded 2 new engineers on codebase navigation, accelerating their ramp-up.
+- Driving end-to-end TSYS core processor changes across 11 co-brand credit card programs (e.g., American Airlines, JetBlue, Wyndham), coordinating technical design reviews, configuration requests, build tracking, and QA validation across test and production environments.
